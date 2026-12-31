@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Plant a Change | Small Actions, Greener Communities",
+    default: "Sharli Plant a Change | Student-Led Green Projects & Small Actions",
     template: "%s | Plant a Change"
   },
   description: siteConfig.description,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
-    title: "Plant a Change | Small Actions, Greener Communities",
+    title: "Sharli Plant a Change | Student-Led Green Projects & Small Actions",
     description: siteConfig.description,
     url: siteConfig.url
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plant a Change",
+    title: "Sharli Plant a Change",
     description: siteConfig.description
   },
   robots: {
