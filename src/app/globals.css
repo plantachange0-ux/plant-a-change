@@ -210,3 +210,28 @@ main:after,.hero-flower,.hero-paper-note,.intro-flower,.intro-stamp,.intro-scrib
 .founder-note p{margin:6px 0;color:#59664f;line-height:1.65}
 .founder-note .handwritten{font-size:1.2rem;color:#718b69}
 @media(max-width:650px){.founder-note{margin:24px auto 0;text-align:left}}
+
+
+/* A real letter-writing desk: editable note + live paper preview */
+.contact-grid{max-width:1050px;margin-inline:auto;display:grid;grid-template-columns:.78fr 1.22fr;gap:34px;align-items:start}
+.letter-composer{display:grid;grid-template-columns:1.08fr .92fr;gap:20px;align-items:stretch}
+.letter-writing-form{display:flex;flex-direction:column;gap:11px;padding:30px 27px;background:#fffdf7;border:1px solid #e4d8c5;box-shadow:0 5px 0 #dfd3c0,0 14px 28px #51452f0c;position:relative}
+.letter-writing-form:before{content:"";position:absolute;top:-9px;left:calc(50% - 48px);width:96px;height:18px;background:#ead8b7d9;border:1px solid #e0cfad}
+.letter-form-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;color:#6f8965;font-size:1.25rem}
+.letter-writing-form label{font-size:.86rem;font-weight:700;color:#5b6d55;margin-top:5px}
+.letter-writing-form input,.letter-writing-form textarea{width:100%;padding:12px 13px;border:1px solid #ded4c3;border-radius:3px;background:#fffefa;color:#455646;font:inherit;line-height:1.55;outline-color:#8ca17c}
+.letter-writing-form textarea{resize:vertical;min-height:150px;background:repeating-linear-gradient(#fffefa 0,#fffefa 32px,#e9e2d7 33px);line-height:33px}
+.letter-send-button{align-self:flex-start;margin-top:8px;cursor:pointer;font:inherit}
+.letter-privacy-note,.form-note{font-size:.78rem;line-height:1.5;color:#7a806f;margin:4px 0}
+.letter-preview{padding:18px;background:#e8e1d3;border:1px solid #d8cbb7;box-shadow:inset 0 0 0 5px #f0eadd;min-height:100%;display:flex;flex-direction:column;gap:14px}
+.preview-topline{display:flex;justify-content:space-between;color:#7b876d;font-size:.67rem;letter-spacing:.14em;font-weight:750;padding:3px 4px}
+.preview-paper{flex:1;min-height:340px;padding:27px 23px;background:repeating-linear-gradient(#fffdf7 0,#fffdf7 32px,#e9e1d4 33px);border:1px solid #e4d8c5;box-shadow:0 3px 0 #d4c7b3;transform:rotate(.5deg)}
+.preview-paper p{color:#596b55;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.preview-paper .handwritten{font-size:1.12rem;color:#6d8662}
+.preview-message{min-height:115px}
+.preview-signoff{margin-bottom:0}
+.preview-sender{margin-top:0;font-weight:700}
+.preview-address{display:flex;flex-direction:column;gap:4px;padding:12px 14px;background:#f8f2e6;border:1px dashed #cbbda6;color:#6d7568;font-size:.8rem;overflow-wrap:anywhere}
+.preview-address span{font-size:.65rem;letter-spacing:.13em}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;max-width:760px}.letter-side{transform:none}.letter-composer{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.letter-composer{grid-template-columns:1fr}.letter-preview{min-height:unset}.preview-paper{min-height:280px}.letter-writing-form{padding:26px 20px}.contact-grid{gap:25px}}
