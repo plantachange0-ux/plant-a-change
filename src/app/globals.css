@@ -76,3 +76,68 @@ body{background-color:#fffdf7;background-image:radial-gradient(#c8b99c22 .7px,tr
 .page-intro{background-color:#fff3e4;background-image:radial-gradient(#c5b18f28 .8px,transparent .8px);background-size:8px 8px}
 .project-modal{border:8px solid #e8d9bd;background:repeating-linear-gradient(#fff9ed 0,#fff9ed 31px,#f0e6d7 32px);box-shadow:5px 7px 0 #bba98d,0 25px 70px #1115}
 @media(max-width:650px){.hero-copy{padding:15px 12px}.meadow-art{height:310px}.vision-board{border-width:9px}.project-illustration{width:120px;height:110px}}
+
+
+/* THE WHOLE WEBSITE: handmade scrapbook, not a template with floral accents */
+:root{--scrap-paper:#fffaf0;--scrap-edge:#d9cbb4;--scrap-ink:#465b43}
+body{background:#f7f0e4;background-image:radial-gradient(#b6a48730 .8px,transparent .8px),linear-gradient(90deg,#fff9edaa,transparent 18%,#fff9ed77);background-size:9px 9px,100% 100%}
+main{overflow:hidden}
+.site-header{background:#fff8e9ed;border-bottom:2px dashed #d7c9b1;box-shadow:0 4px 14px #65563c12}
+.site-header:after{content:"";display:block;height:5px;background:repeating-linear-gradient(90deg,#eebbc5 0 38px,#f4df9c 38px 76px,#b8d2b9 76px 114px,#c9b9dc 114px 152px);opacity:.8}
+.nav-wrap{min-height:90px}
+.brand{font-family:"Kalam",cursive;font-size:1.42rem;color:#52694b}
+.brand-mark{border-radius:8px 50% 50% 50%;transform:rotate(-8deg);background:#e5eddb}
+.nav-tab{border-radius:3px 4px 2px 2px;padding:9px 14px;box-shadow:2px 3px 0 #74654b22;border:1px solid #ffffffa6;transform:rotate(-1deg)}
+.nav-tab:nth-child(even){transform:rotate(1.3deg)}
+.nav-tab:hover{transform:translateY(-4px) rotate(0)}
+.button{border-radius:4px 18px 4px 18px;border:1px dashed #ffffffa8;box-shadow:3px 4px 0 #4c5e3c38,0 5px 12px #3e50301c}
+.button:hover{border-radius:18px 4px 18px 4px}
+.page-intro{position:relative;overflow:hidden;padding:66px 0 74px;background:#eee8d9;background-image:radial-gradient(#ad9b7b30 .8px,transparent .8px);background-size:8px 8px}
+.intro-paper{position:relative;isolation:isolate;max-width:900px;margin:0 auto;padding:54px 68px 50px;background:var(--scrap-paper);border:1px solid #e6dac6;box-shadow:5px 7px 0 #d0c1a8,0 14px 28px #5d51351b;transform:rotate(-.6deg);background-image:repeating-linear-gradient(transparent 0 37px,#e9e1d3 38px,#e9e1d3 39px)}
+.intro-paper:before{content:"";position:absolute;z-index:-1;inset:9px -10px -9px 10px;background:#e8dcca;transform:rotate(1.4deg);border:1px solid #d5c7ae}
+.intro-paper .eyebrow{display:inline-block;background:#e4eddc;padding:5px 12px;transform:rotate(-2deg);border:1px dashed #9eb08c}
+.intro-paper h1{max-width:750px;font-size:clamp(2.8rem,5.6vw,4.7rem);margin:10px 0 15px;text-shadow:2px 2px 0 #fff}
+.intro-paper .lead{max-width:690px;background:#fffaf0cc;display:inline;padding:3px 4px}
+.paper-tape{position:absolute;top:-12px;width:116px;height:28px;background:#e9c6c4c9;box-shadow:0 2px 4px #4e41231c}
+.tape-left{left:12%;transform:rotate(-7deg)}.tape-right{right:13%;background:#d7e2c9d9;transform:rotate(6deg)}
+.intro-stamp{position:absolute;right:35px;top:27px;border:1px dashed #b57e82;border-radius:50%;padding:11px 13px;color:#b57e82;transform:rotate(9deg);font-size:1rem}
+.intro-scribble{display:block;text-align:right;color:#8c806b;font-size:1.05rem;margin-top:23px;transform:rotate(-2deg)}
+.intro-flower{position:absolute;color:#c98791;opacity:.65;font-size:4rem}.intro-flower-one{left:3%;bottom:10%;transform:rotate(-15deg)}.intro-flower-two{right:4%;top:12%;color:#82996e;transform:rotate(12deg)}
+.section{position:relative}
+.section:before{content:"";position:absolute;pointer-events:none;top:22px;left:5%;width:38px;height:38px;border:1px dashed #c4b69b;border-radius:50%;opacity:.5}
+.section-heading{position:relative;padding:0 0 14px}
+.section-heading>div:first-child:after{content:"✿  ✿  ✿";display:block;color:#d89aa2;letter-spacing:.4em;font-size:.9rem;margin-top:14px}
+.section-heading>p{font-family:"Kalam",cursive;font-size:1.12rem;color:#7c7967;transform:rotate(-1deg)}
+.content-grid,.three-cards,.contact-grid{position:relative}
+.content-grid>.prose{padding:28px 34px;background:repeating-linear-gradient(var(--scrap-paper) 0,var(--scrap-paper) 33px,#e9e1d3 34px);border:1px solid #e4d8c3;box-shadow:4px 5px 0 #d4c6ad;transform:rotate(.4deg)}
+.content-grid>div:first-child{position:relative;padding:20px 10px}
+.content-grid>div:first-child:after{content:"✎";position:absolute;right:25px;bottom:10px;font:2.4rem "Kalam";color:#bd898c;transform:rotate(-15deg)}
+.info-card,.project-card{position:relative;border:1px solid #e5d9c4;border-radius:2px;background:var(--scrap-paper);box-shadow:3px 5px 0 #d5c8b3,0 10px 18px #5a513b12;transform:rotate(-.7deg)}
+.info-card:nth-child(2),.project-card:nth-child(2){transform:rotate(1.2deg);margin-top:13px}
+.info-card:nth-child(3),.project-card:nth-child(3){transform:rotate(-1deg)}
+.info-card:before,.project-card:before{content:"";position:absolute;top:-9px;left:calc(50% - 38px);width:76px;height:19px;background:#e8d4b8d9;transform:rotate(-3deg)}
+.info-card:nth-child(2):before,.project-card:nth-child(2):before{background:#d9e7d1e8;transform:rotate(3deg)}
+.card-number{border-radius:3px 50% 50%;font-family:"Kalam",cursive;transform:rotate(-7deg)}
+.project-art{border-radius:0;border:7px solid white;outline:1px solid #e4d8c3;box-shadow:2px 4px 8px #50442d20;transform:rotate(1deg);font-family:"Kalam",cursive;letter-spacing:.15em}
+.project-card:nth-child(2) .project-art{transform:rotate(-2deg)}
+.notice{background:#f8edcf;border:1px dashed #c9b78d;border-left:7px solid #d7bc7d;padding:19px 22px;box-shadow:3px 4px 0 #d8c9ad;transform:rotate(-.25deg)}
+.action-list{border:1px solid #e3d7c4;padding:22px 28px;background:repeating-linear-gradient(#fffaf0 0,#fffaf0 39px,#e8dfd1 40px);box-shadow:4px 5px 0 #d5c8b4}
+.action-item{border-bottom:1px dashed #d4c9b7}
+.action-item span{border-radius:3px 50% 50%;font-family:"Kalam",cursive;background:#e8eddc}
+.contact-grid{align-items:start}
+.letter-side{position:relative;background:repeating-linear-gradient(#fffaf0 0,#fffaf0 35px,#e9e0d3 36px);padding:28px;border:1px solid #e4d8c5;box-shadow:4px 6px 0 #d5c7ae;transform:rotate(-1deg)}
+.letter-side:before{content:"";position:absolute;top:-9px;left:38%;width:100px;height:20px;background:#e8d1b5d9;transform:rotate(3deg)}
+.contact-form{position:relative;border:1px solid #e2d4bd;background:#fffaf0;background-image:repeating-linear-gradient(#fffaf0 0,#fffaf0 38px,#e8e0d3 39px);box-shadow:5px 6px 0 #d4c5ab,0 14px 25px #50452e17;transform:rotate(.5deg)}
+.contact-form:before{content:"✉  YOUR NOTE";position:absolute;right:20px;top:-13px;padding:4px 13px;background:#f1d9dc;border:1px dashed #d2a7aa;font:1rem "Kalam",cursive;transform:rotate(2deg)}
+.contact-form input,.contact-form textarea{border:1px dashed #cbbda6;border-radius:2px;background:#fffdf8}
+.contact-form .button{margin-top:8px}
+.site-footer{background:#dce7d6;border-top:10px solid #8ca17c}
+.site-footer:before{content:"✿  pressed flowers · little notes · hopeful ideas  ✿";display:block;text-align:center;padding:12px;color:#738767;font:1.1rem "Kalam",cursive;background:#f7f0e4;border-bottom:1px dashed #cbbda6}
+.forest-silhouette{position:relative;top:auto;height:70px;margin-bottom:20px;background:#6f8963;border-bottom:5px dotted #d9e5ce}
+.footer-grid>div{background:#f8f3e6a6;padding:18px;border:1px dashed #c0cdb5}
+.footer-links a{font-family:"Kalam",cursive;font-size:1.05rem}
+.copyright{border-top:1px dashed #aebfa3}
+.modal-backdrop{backdrop-filter:blur(5px)}
+.project-modal{border:10px solid #e4d5ba;outline:1px dashed #bca987;outline-offset:-17px;box-shadow:7px 8px 0 #9f8e6e,0 25px 70px #1115}
+.project-modal:before{content:"";position:absolute;top:-12px;left:40%;width:120px;height:23px;background:#e7c9c7e8;transform:rotate(-4deg)}
+@media(max-width:650px){.intro-paper{padding:45px 22px 34px}.intro-stamp{right:12px;top:12px;font-size:.76rem}.intro-paper h1{font-size:2.8rem}.paper-tape{width:75px}.section:before{left:2%;top:12px}.content-grid>.prose,.action-list{padding:18px}.info-card:nth-child(2),.project-card:nth-child(2){margin-top:0}.letter-side{padding:20px}.contact-form{transform:none}.footer-grid>div{padding:14px}}
