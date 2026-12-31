@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
+const requestCounts = new Map<string, { count: number; resetAt: number }>();
+
 const instructions = `
 You are the friendly AI guide for the Plant a Change website, a student-created environmental learning project.
 Help visitors understand the site's mission, project ideas, environmental learning, and ways to participate.
@@ -17,7 +19,7 @@ Do not provide medical, legal, or emergency advice. Keep answers concise and hel
 `;
 
 export async function POST(request: NextRequest) {
-  const apiKey = process.env.OPENAI_API_KEY;
+  const contentLength = Number(request.headers.get("content-length") || 0);\n  if (contentLength > 16000) {\n    return NextResponse.json({ error: "That message is too long. Please shorten it and try again." }, { status: 413 });\n  }\n\n  const forwardedFor = request.headers.get("x-forwarded-for");\n  const clientKey = forwardedFor?.split(",")[0]?.trim() || "unknown";\n  const now = Date.now();\n  const current = requestCounts.get(clientKey);\n  if (current && current.resetAt > now && current.count >= 8) {\n    return NextResponse.json({ error: "A little pause, please. Try again in about a minute." }, { status: 429 });\n  }\n  requestCounts.set(clientKey, current && current.resetAt > now\n    ? { count: current.count + 1, resetAt: current.resetAt }\n    : { count: 1, resetAt: now + 60_000 });\n\n  const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
       { error: "The AI guide is not connected yet. The site owner needs to add the OPENAI_API_KEY in Vercel project settings." },
