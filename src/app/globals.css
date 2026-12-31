@@ -203,3 +203,10 @@ main:after,.hero-flower,.hero-paper-note,.intro-flower,.intro-stamp,.intro-scrib
 .projects-bottom-note p{margin:0;color:#6d7569}
 @media(max-width:850px){.projects-page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.project-tabs{gap:7px}.project-tab{padding:9px 12px;font-size:.83rem}.projects-page-grid{grid-template-columns:1fr;max-width:450px}.projects-bottom-note{flex-wrap:wrap;text-align:center;justify-content:center;padding:22px}.projects-bottom-note div{flex-basis:100%}}
+
+
+/* Creator credit on the About scrapbook page */
+.founder-note{max-width:560px;margin:28px 0 0;padding:20px 22px;background:#f8f0df;border:1px dashed #c9b895;border-radius:4px;box-shadow:3px 4px 0 #e7dcc7;transform:rotate(-.4deg)}
+.founder-note p{margin:6px 0;color:#59664f;line-height:1.65}
+.founder-note .handwritten{font-size:1.2rem;color:#718b69}
+@media(max-width:650px){.founder-note{margin:24px auto 0;text-align:left}}
