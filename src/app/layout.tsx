@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PlantBot from "@/components/PlantBot";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -11,6 +12,8 @@ export const metadata: Metadata = {
     template: "%s | Plant a Change"
   },
   description: siteConfig.description,
+  keywords: ["Sharli Upadhyay", "Sharli Plant a Change", "Plant a Change", "student environmental project", "environmental education", "community sustainability"],
+  alternates: { canonical: siteConfig.url },
   applicationName: siteConfig.name,
   openGraph: {
     type: "website",
@@ -37,7 +40,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     name: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    email: siteConfig.email
+    email: siteConfig.email,
+    founder: { "@type": "Person", name: "Sharli Upadhyay" }
   };
 
   return (
@@ -50,6 +54,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main>{children}</main>
         <Footer />
+        <PlantBot />
       </body>
     </html>
   );
