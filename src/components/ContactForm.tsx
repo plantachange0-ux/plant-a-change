@@ -12,7 +12,11 @@ export default function ContactForm() {
     event.preventDefault();
     const subject = encodeURIComponent(`A letter for Plant a Change from ${name.trim()}`);
     const body = encodeURIComponent(`Dear Plant a Change,\n\n${message.trim()}\n\nFrom,\n${name.trim()}\n${email.trim()}`);
-    window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
+    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.email)}&su=${subject}&body=${body}`;
+    const gmailWindow = window.open(gmailComposeUrl, "_blank", "noopener,noreferrer");
+    if (!gmailWindow) {
+      window.location.href = gmailComposeUrl;
+    }
     setPrepared(true);
   }
 
@@ -26,8 +30,8 @@ export default function ContactForm() {
       <label htmlFor="letter-message">Your letter</label>
       <textarea id="letter-message" name="message" value={message} onChange={e=>setMessage(e.target.value)} required rows={7} maxLength={3000} placeholder="Dear Plant a Change, ..."/>
       <button className="button letter-send-button" type="submit">Fold & send your letter <span aria-hidden="true">✉</span></button>
-      {prepared && <p className="form-note" role="status">Your email app should open with the letter ready to send. Press Send in your email app to deliver it.</p>}
-      <p className="letter-privacy-note">Your message is prepared in your own email app; this website does not store it.</p>
+      {prepared && <p className="form-note" role="status">Gmail should open in a new tab with your letter ready. Review it and press Send in Gmail to deliver it.</p>}
+      <p className="letter-privacy-note">Your message is prepared in Gmail; this website does not store it.</p>
     </form>
     <aside className="letter-preview" aria-live="polite">
       <div className="preview-topline"><span>PREVIEW · YOUR LETTER</span><span>✿</span></div>
