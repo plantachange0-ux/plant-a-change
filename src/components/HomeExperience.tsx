@@ -6,7 +6,8 @@ const projects=[
  {title:"Reuse and recycle",tag:"THINK AGAIN",text:"Make waste reduction easier through reuse, repair and thoughtful recycling habits.",help:"Try a reuse swap, repair something before replacing it, and check local recycling rules.",art:"♻️",tone:"peach"},
  {title:"Greener schools",tag:"LEARN & GROW",text:"Help students explore gardening, conservation and practical sustainability at school.",help:"Share a nature-learning idea with a teacher, start a class plant journal, or learn how your school handles waste.",art:"📚",tone:"blue"}
 ];
-const actions=["Carry a reusable bottle or cup","Choose a reusable bag","Switch off lights when you leave a room","Learn what your local recycling program accepts","Spend time noticing nature nearby","Share one helpful environmental idea"];\nconst projectTabs=[{id:"all",label:"All pages"},{id:"nature",label:"Nature & wildlife"},{id:"everyday",label:"Everyday choices"},{id:"learning",label:"Schools & learning"}];
+const actions=["Carry a reusable bottle or cup","Choose a reusable bag","Switch off lights when you leave a room","Learn what your local recycling program accepts","Spend time noticing nature nearby","Share one helpful environmental idea"];
+const projectTabs=[{id:"all",label:"All pages"},{id:"nature",label:"Nature & wildlife"},{id:"everyday",label:"Everyday choices"},{id:"learning",label:"Schools & learning"}];
 const facts=[
  {title:"Pollinators need a helping hand",text:"Bees, butterflies and other pollinators help many plants reproduce. Native flowers can provide useful habitat.",source:"USDA Forest Service",url:"https://www.fs.usda.gov/wildflowers/pollinators/",icon:"🐝"},
  {title:"Small habits add up",text:"Reusing items, repairing what you can and avoiding unnecessary waste are practical ways to conserve resources.",source:"U.S. EPA",url:"https://www.epa.gov/recycle",icon:"♻️"},
