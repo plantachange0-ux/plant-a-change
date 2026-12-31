@@ -6,8 +6,8 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Link href="/" className="brand footer-brand"><span className="brand-mark">✿</span><span>Plant a <strong>Change</strong></span></Link>
-          <p>Small actions can grow into meaningful change.</p>
+          <Link href="/" className="brand footer-brand"><span className="brand-mark" aria-hidden="true">✿</span><span>Plant a <strong>Change</strong></span></Link>
+          <p>Small actions can grow into meaningful change. 🌱</p>
         </div>
         <div className="footer-links">
           <Link href="/about">About</Link>
@@ -20,7 +20,7 @@ export default function Footer() {
           <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
         </div>
       </div>
-      <div className="container copyright">© {new Date().getFullYear()} Plant a Change. Replace this starter text with your organization's details.</div>
+      <div className="container copyright">© {new Date().getFullYear()} Plant a Change. Growing a greener tomorrow, together.</div>
     </footer>
   );
 }

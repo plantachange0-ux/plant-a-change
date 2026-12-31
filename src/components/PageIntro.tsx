@@ -3,7 +3,7 @@ export default function PageIntro({ eyebrow = "PLANT A CHANGE", title, descripti
   return (
     <section className="page-intro">
       <div className="container narrow">
-        <p className="eyebrow">{eyebrow}</p>
+        <p className="eyebrow">✿ {eyebrow} ✿</p>
         <h1>{title}</h1>
         <p className="lead">{description}</p>
       </div>
