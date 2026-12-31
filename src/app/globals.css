@@ -297,3 +297,10 @@ main:after,.hero-flower,.hero-paper-note,.intro-flower,.intro-stamp,.intro-scrib
 @media(max-width:650px){.plantbot-root{right:12px;bottom:12px}.plantbot-launch{padding:9px 13px;font-size:.83rem}.creator-home-card{grid-template-columns:1fr;text-align:center;justify-items:center;padding:27px 22px}.creator-monogram{width:100px;height:100px}.creator-home-copy h2{font-size:1.7rem}}
 /* Keep decorative flourishes intentional: hide stray floating symbols, not content icons. */
 .hero-flower,.hero-paper-note,.intro-flower,.intro-stamp,.intro-scribble,.vision-stamp,.action-doodle,.letter-flower{display:none!important}
+
+/* Live OpenAI chat composer */
+.plantbot-form{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #e8dfcf}
+.plantbot-form input{min-width:0;flex:1;border:1px solid #d8cdb9;border-radius:12px;padding:11px 12px;background:#fffdf8;color:#344438;font:inherit;font-size:.84rem}
+.plantbot-form button{border:0;border-radius:12px;padding:10px 14px;background:#526e4c;color:white;font:600 .84rem inherit;cursor:pointer}
+.plantbot-form button:disabled,.plantbot-choices button:disabled{opacity:.55;cursor:not-allowed}
+.plantbot-error{margin:4px 14px;color:#a33b32;font-size:.8rem;line-height:1.5}
