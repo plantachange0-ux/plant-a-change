@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Plant a Change",
-  url: "https://plant-a-change-sand.vercel.app",
-  description: "Plant a Change inspires people and communities to take practical steps toward a greener, healthier and more sustainable future.",
+  url: "https://plant-a-change-ke7ujtlw4-plant-a-change.vercel.app",
+  description: "Sharli Upadhyay's Plant a Change is a student-created environmental project inspiring small actions, greener communities, nature projects and everyday sustainability.",
   email: "plantachange0@gmail.com"
 };
