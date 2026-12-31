@@ -19,7 +19,23 @@ Do not provide medical, legal, or emergency advice. Keep answers concise and hel
 `;
 
 export async function POST(request: NextRequest) {
-  const contentLength = Number(request.headers.get("content-length") || 0);\n  if (contentLength > 16000) {\n    return NextResponse.json({ error: "That message is too long. Please shorten it and try again." }, { status: 413 });\n  }\n\n  const forwardedFor = request.headers.get("x-forwarded-for");\n  const clientKey = forwardedFor?.split(",")[0]?.trim() || "unknown";\n  const now = Date.now();\n  const current = requestCounts.get(clientKey);\n  if (current && current.resetAt > now && current.count >= 8) {\n    return NextResponse.json({ error: "A little pause, please. Try again in about a minute." }, { status: 429 });\n  }\n  requestCounts.set(clientKey, current && current.resetAt > now\n    ? { count: current.count + 1, resetAt: current.resetAt }\n    : { count: 1, resetAt: now + 60_000 });\n\n  const apiKey = process.env.OPENAI_API_KEY;
+  const contentLength = Number(request.headers.get("content-length") || 0);
+  if (contentLength > 16000) {
+    return NextResponse.json({ error: "That message is too long. Please shorten it and try again." }, { status: 413 });
+  }
+
+  const forwardedFor = request.headers.get("x-forwarded-for");
+  const clientKey = forwardedFor?.split(",")[0]?.trim() || "unknown";
+  const now = Date.now();
+  const current = requestCounts.get(clientKey);
+  if (current && current.resetAt > now && current.count >= 8) {
+    return NextResponse.json({ error: "A little pause, please. Try again in about a minute." }, { status: 429 });
+  }
+  requestCounts.set(clientKey, current && current.resetAt > now
+    ? { count: current.count + 1, resetAt: current.resetAt }
+    : { count: 1, resetAt: now + 60_000 });
+
+  const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
       { error: "The AI guide is not connected yet. The site owner needs to add the OPENAI_API_KEY in Vercel project settings." },
