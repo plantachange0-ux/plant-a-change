@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import PlantBot from "@/components/PlantBot";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -54,7 +53,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main>{children}</main>
         <Footer />
-        <PlantBot />
       </body>
     </html>
   );
